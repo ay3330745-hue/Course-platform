@@ -1,0 +1,192 @@
+.hero{
+    width:100%;
+    min-height:100vh;
+
+    background-image:url("/hero-bg.webp");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:center;
+
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.25);
+}
+
+.hero-container{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:relative;
+    z-index:2;
+
+}
+
+.hero-left{
+
+    width:50%;
+    color:rgb(225, 217, 217);
+
+}
+
+.hero-left h1{
+
+    font-size:45px;
+    line-height:1.2;
+    font-weight:700;
+    color:white;
+
+}
+
+.hero-left span{
+
+    color:#236adc;
+
+}
+
+.hero-left p{
+
+    margin:30px 0;
+
+    font-size:20px;
+
+    line-height:1.7;
+
+    max-width:550px;
+    
+    color:rgb(225, 217, 217);
+
+}
+
+.hero-btn{
+
+    padding:16px 36px;
+
+    background:transparent;
+
+    color:white;
+
+    border:2px solid white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+    display:inline-block;
+
+    text-decoration:none;
+
+}
+
+.hero-btn:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+.hero-right{
+
+    width:450px;
+
+}
+
+.enquiry-box{
+
+    background:#dbe8ff;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.enquiry-box h2{
+
+    font-size:34px;
+
+    margin-bottom:25px;
+
+}
+
+.enquiry-box label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    margin-top:15px;
+
+    font-weight:600;
+
+}
+
+.enquiry-box input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+}
+
+.submit-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    background:#2b5cff;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.submit-btn:hover{
+
+    background:#1846ea;
+
+}
+
+.submit-btn:disabled{
+
+    background:#93b3ff;
+
+    cursor:not-allowed;
+
+}

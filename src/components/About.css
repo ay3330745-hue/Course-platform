@@ -1,0 +1,300 @@
+/* ===========================
+   ABOUT HERO
+=========================== */
+
+.about-hero{
+    width:100%;
+    height:420px;
+    background:url("/hero-bg.webp") center center/cover no-repeat;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.about-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.about-content{
+    position:relative;
+    z-index:2;
+    width:90%;
+    max-width:900px;
+    text-align:center;
+    color:#fff;
+}
+
+.about-content h1{
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* ===========================
+   VISION & MISSION
+=========================== */
+
+.vision-section{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.vision-card{
+    background:#eef5ff;
+    border:1px solid #dbe8ff;
+    border-radius:16px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.vision-card:hover{
+    transform:translateY(-8px);
+}
+
+.vision-card .icon{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#2563eb;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.vision-card h2{
+    font-size:30px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.vision-card p{
+    color:#555;
+    line-height:1.8;
+    font-size:17px;
+}
+
+/* ===========================
+   WHY SECTION
+=========================== */
+
+.why-section{
+    padding:80px 0;
+    background:#fff;
+}
+
+.why-container{
+    width:90%;
+    max-width:950px;
+    margin:auto;
+    text-align:center;
+}
+
+.why-container h2{
+    font-size:44px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.why-container p{
+    color:#666;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* ===========================
+   IMPACT SECTION
+=========================== */
+
+.impact-section{
+    padding:80px 0;
+    background:#f5f9ff;
+}
+
+.impact-heading{
+    width:90%;
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.impact-heading h2{
+    font-size:44px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.impact-heading p{
+    color:#666;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.impact-grid{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.impact-card{
+    background:#fff;
+    border-radius:15px;
+    padding:30px 20px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.impact-card:hover{
+    transform:translateY(-8px);
+}
+
+.impact-card h3{
+    font-size:36px;
+    color:#2563eb;
+    margin-bottom:12px;
+    font-weight:700;
+}
+
+.impact-card p{
+    color:#666;
+    font-size:16px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.about-content h1{
+    font-size:44px;
+}
+
+.about-content p{
+    font-size:18px;
+}
+
+.vision-section{
+    grid-template-columns:1fr;
+}
+
+.impact-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.about-hero{
+    height:320px;
+}
+
+.about-content{
+    width:90%;
+}
+
+.about-content h1{
+    font-size:34px;
+}
+
+.about-content p{
+    font-size:15px;
+    line-height:1.7;
+}
+
+.vision-section{
+    grid-template-columns:1fr;
+    margin:60px auto;
+}
+
+.vision-card{
+    padding:24px;
+}
+
+.vision-card .icon{
+    width:50px;
+    height:50px;
+    font-size:22px;
+}
+
+.vision-card h2{
+    font-size:24px;
+}
+
+.vision-card p{
+    font-size:15px;
+}
+
+.why-container h2,
+.impact-heading h2{
+    font-size:32px;
+}
+
+.why-container p,
+.impact-heading p{
+    font-size:15px;
+}
+
+.impact-grid{
+    grid-template-columns:1fr;
+}
+
+.impact-card{
+    padding:24px;
+}
+
+.impact-card h3{
+    font-size:30px;
+}
+
+}
+
+@media(max-width:480px){
+
+.about-hero{
+    height:280px;
+}
+
+.about-content h1{
+    font-size:28px;
+}
+
+.about-content p{
+    font-size:14px;
+}
+
+.vision-card{
+    padding:20px;
+}
+
+.vision-card h2{
+    font-size:22px;
+}
+
+.impact-card h3{
+    font-size:28px;
+}
+
+}

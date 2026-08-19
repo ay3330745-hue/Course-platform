@@ -1,0 +1,42 @@
+.filter-section {
+  width: 90%;
+  margin: 70px auto;
+  text-align: center;
+}
+
+.filter-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #444;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.filter-buttons button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.filter-buttons button.active {
+  background: #2563eb;
+  color: white;
+}

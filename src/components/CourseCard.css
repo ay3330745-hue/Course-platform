@@ -1,0 +1,178 @@
+.course-card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.image-box{
+    position:relative;
+    overflow:hidden;
+}
+
+.image-box img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:contain;
+background:#f8fafc;
+
+    object-position:center;
+
+    transition:.5s;
+
+    display:block;
+
+}
+
+.course-card:hover img{
+    transform:scale(1.03);
+}
+
+.category{
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#2563eb;
+    color:white;
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.card-body{
+    padding:22px;
+}
+
+.top-info{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:12px;
+    color:#555;
+    font-size:14px;
+}
+
+.card-body h3{
+    font-size:24px;
+    margin-bottom:12px;
+    color:#111827;
+}
+
+.card-body p{
+    color:#666;
+    line-height:1.6;
+    margin-bottom:18px;
+}
+
+.students{
+    color:#2563eb;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.price{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:22px;
+}
+
+.price h2{
+    color:#2563eb;
+    font-size:28px;
+}
+
+.price del{
+    color:#999;
+}
+
+.btn-group{
+    display:flex;
+    gap:12px;
+}
+
+.details-btn{
+    flex:1;
+    padding:12px;
+    border:2px solid #2563eb;
+    background:white;
+    color:#2563eb;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+
+}
+
+.details-btn:hover{
+    background:#2563eb;
+    color:white;
+}
+
+.enroll-btn{
+    flex:1;
+    padding:12px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+
+}
+
+.enroll-btn:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:768px){
+
+.image-box img{
+
+    height:160px;
+
+}
+
+
+.card-body{
+
+    padding:18px;
+
+}
+
+
+.card-body h3{
+
+    font-size:20px;
+
+}
+
+
+.price h2{
+
+    font-size:24px;
+
+}
+
+
+}

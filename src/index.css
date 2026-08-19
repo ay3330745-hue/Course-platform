@@ -1,0 +1,288 @@
+:root {
+
+  --text: #475467;
+  --text-h: #101828;
+
+  --bg: #ffffff;
+
+  --border: #e4e7ec;
+
+  --accent: #7c3aed;
+
+
+  font-family: "Inter", system-ui, sans-serif;
+
+  font-size: 18px;
+
+  color: var(--text);
+
+  background: var(--bg);
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+}
+
+
+
+/* BODY FULL SCREEN */
+
+body {
+
+  margin:0;
+
+  min-height:100vh;
+
+  background:
+
+  radial-gradient(
+    circle at top left,
+    rgba(124,58,237,0.08),
+    transparent 30%
+  ),
+
+  radial-gradient(
+    circle at bottom right,
+    rgba(59,130,246,0.08),
+    transparent 30%
+  ),
+
+  #ffffff;
+
+
+}
+
+
+
+/* MAIN AREA */
+
+#root {
+
+  width:100%;
+
+  max-width:1400px;
+
+  margin:auto;
+
+  min-height:100vh;
+
+
+  background:#ffffff;
+
+
+  display:flex;
+
+  flex-direction:column;
+
+
+  box-sizing:border-box;
+
+}
+
+
+
+/* HEADINGS */
+
+h1,
+h2 {
+
+  color:#101828;
+
+  font-weight:700;
+
+}
+
+
+
+h1 {
+
+  font-size:56px;
+
+  letter-spacing:-1.5px;
+
+
+  background:linear-gradient(
+    90deg,
+    #111827,
+    #7c3aed
+  );
+
+
+  -webkit-background-clip:text;
+
+  color:transparent;
+
+
+}
+
+
+
+h2 {
+
+  font-size:26px;
+
+}
+
+
+
+p {
+
+ color:#667085;
+
+}
+
+
+
+/* BUTTON / CARD SHADOW */
+
+button,
+.card {
+
+  background:white;
+
+  border:1px solid #eaecf0;
+
+  box-shadow:
+
+  0 10px 30px rgba(16,24,40,0.08);
+
+
+}
+
+
+
+/* CODE BOX */
+
+code {
+
+ background:#f2f4f7;
+
+ color:#344054;
+
+ padding:8px 12px;
+
+ border-radius:8px;
+
+}
+
+
+
+/* =====================
+      MOBILE
+===================== */
+
+
+@media(max-width:1024px){
+
+
+body{
+
+ background:#ffffff;
+
+}
+
+
+
+#root{
+
+ width:100%;
+
+ padding:0 15px;
+
+}
+
+
+
+h1{
+
+ font-size:38px;
+
+ line-height:120%;
+
+}
+
+
+
+h2{
+
+ font-size:22px;
+
+}
+
+
+
+p{
+
+ font-size:16px;
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+#root{
+
+ padding:0 12px;
+
+}
+
+
+
+h1{
+
+ font-size:30px;
+
+}
+
+
+h2{
+
+ font-size:20px;
+
+}
+
+
+button{
+
+ width:100%;
+
+}
+
+
+
+}
+
+/* ===========================
+   SHARED FORM STATUS MESSAGE
+   Used by FormStatus.jsx across every form (Login, Signup, Contact,
+   InternshipForm, Hero's enquiry form, CourseDetails enroll status) so
+   the success/error styling only needs to be defined once.
+=========================== */
+
+.form-status{
+  padding:10px 14px;
+  border-radius:8px;
+  font-size:14px;
+  text-align:center;
+  margin-top:12px;
+  margin-bottom:20px;
+}
+
+.form-status.success{
+  background:#f0fdf4;
+  color:#16a34a;
+  border:1px solid #bbf7d0;
+}
+
+.form-status.error{
+  background:#fef2f2;
+  color:#dc2626;
+  border:1px solid #fecaca;
+}

@@ -1,0 +1,79 @@
+.journey-section{
+    width:90%;
+    max-width:1400px;
+    margin:90px auto;
+}
+
+.journey-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.journey-heading h2{
+    font-size:40px;
+    color:#111827;
+}
+
+.journey-heading p{
+    color:#6b7280;
+    margin-top:12px;
+    font-size:17px;
+}
+
+.journey-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+}
+
+.journey-card{
+    position:relative;
+    background:#fff;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.journey-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 35px rgba(37,99,235,.18);
+}
+
+.step-number{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#2563eb;
+    color:#fff;
+    font-size:24px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 20px;
+}
+
+.journey-card h3{
+    font-size:22px;
+    margin-bottom:15px;
+    color:#111827;
+}
+
+.journey-card p{
+    color:#6b7280;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+.journey-heading h2{
+font-size:32px;
+}
+
+.journey-card{
+padding:25px;
+}
+
+}

@@ -1,0 +1,45 @@
+.internship-page{
+  padding:80px 8%;
+  background:#f8fafc;
+  min-height:100vh;
+}
+
+.internship-container{
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+.internship-container h1{
+  font-size:42px;
+  color:#0f172a;
+  margin-bottom:20px;
+}
+
+.internship-container p{
+  color:#555;
+  margin-bottom:50px;
+  line-height:1.8;
+}
+
+.internship-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.internship-card{
+  background:#fff;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.internship-card h3{
+  color:#2563eb;
+  margin-bottom:15px;
+}
+
+.internship-card p{
+  color:#555;
+}

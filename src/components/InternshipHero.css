@@ -1,0 +1,285 @@
+/* ==============================
+   INTERNSHIP HERO
+============================== */
+
+.internship-hero{
+    width:100%;
+    min-height:90vh;
+    position:relative;
+    background:url("/hero-bg.webp");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+
+.internship-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to right,
+        rgba(0,0,0,.70),
+        rgba(0,0,0,.45)
+    );
+}
+
+.internship-container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+
+    position:relative;
+    z-index:2;
+}
+
+/* LEFT */
+
+.internship-left{
+    flex:1;
+    color:#fff;
+}
+
+.internship-tag{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:#2563eb;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+}
+
+.internship-left h1{
+
+    font-size:58px;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+    font-weight:700;
+}
+
+.internship-left h1 span{
+
+    color:#60a5fa;
+}
+
+.internship-left p{
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    color:#f3f4f6;
+
+    max-width:650px;
+
+    margin-bottom:35px;
+}
+
+.apply-btn{
+
+    padding:16px 38px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.apply-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+}
+
+/* RIGHT */
+
+.internship-right{
+
+    width:420px;
+
+    display:grid;
+
+    gap:20px;
+}
+
+.stat-box{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.stat-box:hover{
+
+    transform:translateY(-8px);
+}
+
+.stat-box h2{
+
+    color:#2563eb;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+}
+
+.stat-box p{
+
+    color:#555;
+
+    font-size:17px;
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:992px){
+
+.internship-container{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:80px 0;
+}
+
+.internship-left h1{
+
+    font-size:46px;
+}
+
+.internship-left p{
+
+    margin:auto;
+
+    margin-bottom:35px;
+}
+
+.internship-right{
+
+    width:100%;
+
+    max-width:500px;
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.internship-hero{
+
+    min-height:auto;
+
+    padding:100px 0 70px;
+}
+
+.internship-left h1{
+
+    font-size:34px;
+}
+
+.internship-left p{
+
+    font-size:16px;
+}
+
+.apply-btn{
+
+    width:100%;
+}
+
+.internship-right{
+
+    grid-template-columns:1fr;
+
+    width:100%;
+}
+
+.stat-box{
+
+    padding:22px;
+}
+
+.stat-box h2{
+
+    font-size:32px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.internship-left h1{
+
+    font-size:28px;
+}
+
+.internship-tag{
+
+    font-size:13px;
+}
+
+.internship-left p{
+
+    font-size:15px;
+}
+
+.stat-box h2{
+
+    font-size:28px;
+}
+
+.stat-box p{
+
+    font-size:15px;
+}
+
+}

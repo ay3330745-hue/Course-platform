@@ -1,3 +1,7 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 :root {
 
   --text: #475467;
@@ -22,6 +26,7 @@
   -webkit-font-smoothing: antialiased;
 
 }
+
 
 
 

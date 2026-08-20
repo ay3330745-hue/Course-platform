@@ -190,3 +190,77 @@
     cursor:not-allowed;
 
 }
+
+/* ===========================
+   RESPONSIVE MEDIA QUERIES
+=========================== */
+
+@media (max-width: 992px) {
+    .hero {
+        min-height: auto;
+        padding: 60px 0;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hero-left {
+        width: 100%;
+    }
+
+    .hero-left h1 {
+        font-size: 36px;
+    }
+
+    .hero-left p {
+        margin: 20px auto;
+        font-size: 17px;
+    }
+
+    .hero-right {
+        width: 100%;
+        max-width: 480px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-left h1 {
+        font-size: 28px;
+    }
+
+    .hero-left p {
+        font-size: 15px;
+    }
+
+    .hero-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+
+    .enquiry-box {
+        padding: 22px 18px;
+        text-align: left;
+    }
+
+    .enquiry-box h2 {
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 18px;
+    }
+
+    .enquiry-box input {
+        padding: 12px;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+}

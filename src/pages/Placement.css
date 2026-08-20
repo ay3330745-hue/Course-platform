@@ -66,3 +66,21 @@
   color:#555;
   line-height:1.7;
 }
+
+@media(max-width:768px){
+  .placement-page{
+    padding:40px 5%;
+  }
+  .placement-container h1{
+    font-size:30px;
+  }
+  .placement-text{
+    margin:15px auto 30px;
+    font-size:15px;
+  }
+  .placement-stats,
+  .placement-features{
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+  }
+}

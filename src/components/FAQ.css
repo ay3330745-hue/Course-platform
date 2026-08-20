@@ -56,3 +56,19 @@
   color:#555;
   line-height:1.8;
 }
+
+@media(max-width:768px){
+  .faq-page{
+    padding:40px 5%;
+  }
+  .faq-container h1{
+    font-size:30px;
+  }
+  .faq-subtitle{
+    margin:10px 0 30px;
+    font-size:15px;
+  }
+  .faq-question h3{
+    font-size:16px;
+  }
+}

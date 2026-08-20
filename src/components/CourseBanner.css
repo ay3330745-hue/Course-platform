@@ -53,5 +53,45 @@ font-size:16px;
 
 .banner-right img{
 width:420px;
+max-width:100%;
 border-radius:20px;
 }
+
+@media(max-width:992px){
+.course-banner{
+padding:60px 5%;
+}
+.banner-content{
+flex-direction:column;
+text-align:center;
+gap:40px;
+}
+.banner-left h1{
+font-size:36px;
+}
+.banner-info{
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+.banner-right img{
+width:100%;
+max-width:380px;
+}
+}
+
+@media(max-width:576px){
+.course-banner{
+padding:40px 15px;
+}
+.banner-left h1{
+font-size:28px;
+}
+.banner-left p{
+font-size:15px;
+}
+.banner-btn{
+width:100%;
+box-sizing:border-box;
+}
+}

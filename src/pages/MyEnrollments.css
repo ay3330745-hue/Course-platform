@@ -51,7 +51,7 @@
 
 .enrollment-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
     gap:26px;
 }
 
@@ -133,7 +133,14 @@
 }
 
 @media(max-width:600px){
+    .my-enrollments {
+        margin: 40px auto;
+    }
     .my-enrollments h1{
         font-size:28px;
     }
+    .enrollment-card img {
+        height: 180px;
+    }
 }
+

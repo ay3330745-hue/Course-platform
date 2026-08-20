@@ -72,3 +72,20 @@
   color:#555;
   line-height:1.7;
 }
+
+@media(max-width:768px){
+  .testimonial-page{
+    padding:40px 5%;
+  }
+  .testimonial-container h1{
+    font-size:30px;
+  }
+  .testimonial-subtitle{
+    margin:10px 0 30px;
+    font-size:15px;
+  }
+  .testimonial-grid{
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+  }
+}

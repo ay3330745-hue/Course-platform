@@ -156,23 +156,40 @@ text-decoration:none;
 
 .card-body{
 
-    padding:18px;
+    padding:16px;
 
 }
 
 
 .card-body h3{
 
-    font-size:20px;
+    font-size:19px;
 
 }
 
 
 .price h2{
 
-    font-size:24px;
+    font-size:22px;
 
 }
 
+.btn-group {
+    gap:8px;
+}
+
+.details-btn, .enroll-btn {
+    padding:10px 8px;
+    font-size:14px;
+}
 
 }
+
+@media(max-width:400px){
+.btn-group {
+    flex-direction:column;
+}
+.details-btn, .enroll-btn {
+    width:100%;
+}
+}

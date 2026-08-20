@@ -40,3 +40,20 @@
   background: #2563eb;
   color: white;
 }
+
+@media (max-width: 600px) {
+  .filter-section {
+    margin: 40px auto;
+  }
+  .filter-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+  .filter-buttons {
+    gap: 10px;
+  }
+  .filter-buttons button {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
